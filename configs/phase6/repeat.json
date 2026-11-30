@@ -1,0 +1,13 @@
+﻿{
+  "version": "phase6-repeat-v1",
+  "stage": "repeat",
+  "seeds": [3101],
+  "scenarios": ["recurring_concept"],
+  "policies": ["budget", "memory", "reuse"],
+  "methods": ["euclidean"],
+  "draws": 100,
+  "recent_count": 1500,
+  "candidate_budget": 2,
+  "max_distance": 1.0,
+  "min_improvement": 0.005
+}

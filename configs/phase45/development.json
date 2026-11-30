@@ -1,0 +1,43 @@
+{
+  "protocol_version": "phase45-v1",
+  "maturity": {
+    "horizon_hours": 3,
+    "window": 1000,
+    "minimum": 500,
+    "positives": 20,
+    "negatives": 100,
+    "coverage": 0.9
+  },
+  "auc_drop": 0.15,
+  "performance_persistence": 2,
+  "min_feature_effect": 0.15,
+  "confirmations": {
+    "single": 2,
+    "family": 3,
+    "persistent": 4
+  },
+  "quiet_to_resolve": 2,
+  "reference_policy": "fixed",
+  "matching_horizon": 1000,
+  "acceptance": {
+    "stationary_reduction_fraction": 0.75,
+    "max_false_per_1000": 0.08,
+    "min_covariate_recall": 0.8,
+    "min_concept_recall": 0.8,
+    "max_false_adaptation_incidents": 0,
+    "false_concept_must_reduce": true
+  },
+  "dataset": {
+    "train_size": 6000,
+    "validation_size": 2000,
+    "evaluation_size": 5000,
+    "onset": 2500,
+    "duration": 750,
+    "interval_minutes": 1
+  },
+  "partition": "development",
+  "seeds": [
+    501,
+    502
+  ]
+}

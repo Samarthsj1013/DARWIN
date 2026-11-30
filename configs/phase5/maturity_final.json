@@ -1,0 +1,34 @@
+{
+  "protocol": "phase5-maturity-v2",
+  "stage": "final",
+  "seeds": [
+    1201,
+    1202,
+    1203
+  ],
+  "core_scenarios": [
+    "stationary",
+    "covariate",
+    "concept"
+  ],
+  "supplemental_scenarios": [
+    "gradual",
+    "recurring",
+    "combined",
+    "delayed",
+    "missing",
+    "insufficient",
+    "quality"
+  ],
+  "min_total": 500,
+  "min_positive": 20,
+  "min_negative": 100,
+  "min_improvement": 0.005,
+  "objective": "average_precision",
+  "evaluation_budget": 8,
+  "train_budget": 4,
+  "recent_count": 4000,
+  "compute_weight": 0.0001,
+  "label_horizon_hours": 3.0,
+  "min_label_coverage": 0.9
+}

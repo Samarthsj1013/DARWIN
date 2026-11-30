@@ -1,0 +1,5 @@
+# Local job orchestration — prototype
+
+One application process launches a child process and uses a SQLite job ledger to run at most one authorized research job at a time. State is persisted as queued, running, completed, failed, cancelled or interrupted; startup classifies unfinished jobs as interrupted. Polling queries the actual database state, not a frontend timer. An explicitly authorized stop terminates the local child process and retains partial artifacts. A completed engine call can still return an insufficient-evidence research outcome; inspect its report. Timestamps in the job ledger are wall-clock times, while replay monitoring uses virtual transaction time.
+
+The child process is not a security sandbox, and this design does not implement preemptive resource quotas, multi-worker coordination or durable in-flight resumption. Run only one API process against this database. Stopping the API or worker abruptly can interrupt an experiment; unique partial artifacts are preserved. Orphaned workers and hard crashes are not comprehensively verified. Do not start a second API instance against the same ledger.

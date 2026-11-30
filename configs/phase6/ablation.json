@@ -1,0 +1,13 @@
+﻿{
+  "version": "phase6-ablation-v1",
+  "stage": "ablation",
+  "seeds": [3401, 3402],
+  "scenarios": ["recurring_concept"],
+  "policies": ["reuse", "no_similarity", "no_negative", "no_cost", "memory", "no_quality"],
+  "methods": ["euclidean"],
+  "draws": 100,
+  "recent_count": 1500,
+  "candidate_budget": 2,
+  "max_distance": 1.0,
+  "min_improvement": 0.005
+}

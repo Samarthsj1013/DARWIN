@@ -1,0 +1,3 @@
+# Model versions
+
+Each version has a caller-provided unique identifier, immutable parent, artifact reference and SHA-256 digest, plus versioned JSON metadata. The minimum metadata fields are `family`, `feature_schema`, `preprocessing`, `calibration`, `threshold` and an ISO timezone-aware `training_cutoff`. Additional provenance fields can record strategy, training fingerprint, parameters, seed, source and dependency versions, costs and experience IDs. Missing optional fields are unavailable, not zero. The same file may be referenced by multiple configurations; no artifact copy is performed. A registry identifier is stable, but the referenced local file is not write-protected, so every use requires verification.

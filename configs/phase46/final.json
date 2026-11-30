@@ -1,0 +1,59 @@
+{
+  "protocol_version": "phase46-v1",
+  "partition": "final",
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819,
+    820
+  ],
+  "dataset": {
+    "train_size": 6000,
+    "validation_size": 2000,
+    "evaluation_size": 5000,
+    "onset": 2500,
+    "duration": 750,
+    "interval_minutes": 1
+  },
+  "maturity": {
+    "horizon_hours": 3,
+    "window": 1000,
+    "minimum": 500,
+    "positives": 20,
+    "negatives": 100,
+    "coverage": 0.9
+  },
+  "auc_drop": 0.15,
+  "performance_persistence": 2,
+  "min_feature_effect": 0.15,
+  "confirmations": {
+    "single": 2,
+    "family": 3,
+    "persistent": 4
+  },
+  "quiet_to_resolve": 2,
+  "matching_horizon": 1000,
+  "acceptance": {
+    "stationary_per_1000_max": 0.08,
+    "covariate_recall_min": 0.8,
+    "concept_recall_min": 0.8,
+    "stationary_adaptation_max": 0
+  },
+  "selected_strategy": "dual"
+}

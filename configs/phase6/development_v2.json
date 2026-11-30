@@ -1,0 +1,14 @@
+﻿{
+  "version": "phase6-dev-v2",
+  "stage": "development-v2",
+  "seeds": [2102],
+  "scenarios": ["recurring_concept", "stationary"],
+  "policies": ["static", "scheduled", "full", "budget", "memory", "reuse", "frequency"],
+  "methods": ["euclidean"],
+  "draws": 100,
+  "recent_count": 1500,
+  "candidate_budget": 2,
+  "max_distance": 1.0,
+  "min_improvement": 0.005,
+  "random_seed": 42
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "sudden_covariate",
+  "seed": 302,
+  "train_size": 6000,
+  "validation_size": 2000,
+  "evaluation_size": 5000,
+  "onset": 2500,
+  "duration": 1000,
+  "monitoring_every": 250,
+  "window_count": 500,
+  "window_hours": 8,
+  "pattern": "sudden",
+  "mechanism": "covariate"
+}

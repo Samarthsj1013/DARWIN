@@ -1,0 +1,3 @@
+# Lifecycle
+
+Registration creates `candidate`; validation moves it to `validated` or `rejected`. Approved explicit simulation promotion moves a validated or previously superseded version to `active`, superseding the former active version. Rollback requires a superseded target and the same explicit workflow. An inactive candidate, validated, rejected or superseded version may be archived or quarantined via the Python API; active, archived and quarantined models cannot be activated through these paths. Each transition is recorded in the SQLite audit, subject to the limitations in [security](REGISTRY_SECURITY.md).

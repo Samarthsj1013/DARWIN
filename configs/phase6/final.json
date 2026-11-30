@@ -1,0 +1,15 @@
+﻿{
+  "version": "phase6-final-v1",
+  "stage": "final",
+  "seeds": [3101, 3102, 3103, 3104, 3105],
+  "scenarios": ["recurring_concept", "recurring_covariate"],
+  "supplemental_scenarios": ["stationary", "abca", "similar", "unseen", "gradual", "recurring_combined", "delayed", "missing"],
+  "supplemental_seeds": [3101],
+  "policies": ["static", "scheduled", "full", "budget", "memory", "reuse", "frequency"],
+  "methods": ["euclidean"],
+  "draws": 100,
+  "recent_count": 1500,
+  "candidate_budget": 2,
+  "max_distance": 1.0,
+  "min_improvement": 0.005
+}

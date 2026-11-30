@@ -1,0 +1,5 @@
+# Application architecture — Phase 9 work in progress
+
+The local React/Vite client uses the versioned FastAPI service. The service reads allowlisted historical JSON, a read-only historical Phase 7 SQLite fixture, a separate application simulation registry and a separate job database. It invokes existing Phase 3 and Phase 5 research engines for explicitly authorized synthetic jobs. It does not connect detector observations to adaptation or automatically promote models. The initial simulation compatibility profile is taken from the imported candidate, not a certified deployment contract. No production service is established.
+
+The reference is the Phase 2 seed-42 logistic pipeline, SHA-256 `bfc17805ab5560b670e32cd79358c7b13381fa8a2ee57ad49b3a3888a41a66b2`. A local inspection matched its fitted feature order to its baseline report and identified its ColumnTransformer and LogisticRegression. This designation is research-only; it does not retroactively identify a production champion. Full dtype compatibility and filesystem immutability are not established.

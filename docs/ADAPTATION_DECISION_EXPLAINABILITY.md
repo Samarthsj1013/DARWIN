@@ -1,0 +1,3 @@
+# Adaptation and lifecycle decision evidence
+
+The evidence adapter accepts explicit `adaptation`, `candidate` and `lifecycle` records, returns an allowlisted versioned record and generates a deterministic status/reason sentence. It does not itself run adaptation or approve a transition. The caller must supply actual contemporaneous records and their availability cutoff; local timestamps and the integrity of external records are not authenticated. Missing evidence remains missing. Generic filtering alone does not establish that all candidate constraints or source audit events were connected; see current verification status.

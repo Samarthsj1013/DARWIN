@@ -1,0 +1,14 @@
+{
+  "name": "phase4-original",
+  "window": 500,
+  "confirmation": 2,
+  "cooldown": 2,
+  "reference_policy": "fixed",
+  "alpha": 0.01,
+  "minimum": 100,
+  "min_ks": 0.1,
+  "min_psi": 0.2,
+  "min_wasserstein": 0.3,
+  "min_js": 0.1,
+  "note": "Original Monitor rule: any detection in two consecutive snapshots"
+}

@@ -1,0 +1,3 @@
+# Frontend architecture — incomplete
+
+The local client is React, TypeScript, Vite and TanStack Query. It uses same-origin Vite proxying to reach FastAPI. Nine navigation views exist. The overview, bounded replay and adaptation forms, evidence inspection, explanation contribution charts and isolated simulation controls consume actual API responses. Several views currently display structured evidence as JSON and lack the requested detailed visualizations and interactions. Loading and API error states exist, but full accessibility, input, caching, responsive and error-path testing is not complete.

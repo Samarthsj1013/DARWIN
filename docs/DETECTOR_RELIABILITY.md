@@ -1,0 +1,9 @@
+# Detector reliability
+
+Phase 4.5 preserves the original monitor as a matched baseline. Revised research observers group detections by family and signal: multiple tests on the same quantity are not independent votes. A corrected KS effect threshold, consecutive-snapshot confirmation and two quiet snapshots provide practical filtering and hysteresis. The single-family, family and longer-persistence variants are compared on the same stream. Overlapping windows are dependent, so repeated confirmations are not independent trials and do not guarantee a fixed false-alarm probability.
+
+Label-dependent AUC comparison uses event-time cohorts with the same three-hour observation horizon, minimum 500 timely labels, 20 positives, 100 negatives and 90% coverage, in both reference and current cohorts. A label arriving later than the horizon remains unobserved for this comparison. Partial observation is reported; the runtime cannot know whether a missing label is permanently unavailable. Outcome-dependent missingness can still bias comparisons even with these guards. Arrival-order detectors in the preserved Phase 4 monitor remain a baseline and should not be interpreted as maturity-corrected.
+
+Strict matching requires first evidence and confirmation after the injected onset, within 1,000 transactions and before a subsequent onset. Unmatched, late, overlapping and missed incidents remain visible. Onset information is used only after replay for evaluation. The isolated workspace and before/after hashes improve lineage, but do not constitute a signed or hermetic build. See the [protocol](PHASE_4_5_PROTOCOL.md) and [audit](PHASE_4_5_AUDIT.md).
+
+The frozen final evaluation failed its sudden concept recall gate (0/5), despite zero observed stationary incidents. See [full results](PHASE_4_5_EXPERIMENTS.md). Further tuning requires a fresh, predeclared holdout.

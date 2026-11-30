@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "prior",
+  "seed": 201,
+  "train_size": 6000,
+  "validation_size": 2000,
+  "evaluation_size": 400,
+  "onset": 200,
+  "duration": 100,
+  "monitoring_every": 50,
+  "window_count": 200,
+  "window_hours": 3,
+  "pattern": "sudden",
+  "mechanism": "prior"
+}

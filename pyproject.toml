@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "darwin-adaptive-ml"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "river", "pydantic", "fastapi", "uvicorn"]
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "ruff", "httpx"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=darwin --cov-report=term-missing"
+[tool.ruff]
+extend-exclude = [".venv-repro-check"]
+target-version = "py312"
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]

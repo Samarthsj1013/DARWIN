@@ -1,0 +1,3 @@
+# Simulation rollback and recovery
+
+Rollback is an explicitly approved request to a previously active, superseded version. It checks the current pointer, eligibility, artifact checksum, schema, preprocessing and calibration, then updates the pointer, states and audit in one SQLite transaction. A failed transaction rolls back these changes; it does not remove any version. After an interruption reopen the same SQLite database, inspect `active`, `history` and `audit`, verify the target artifact and make a new request if the existing request is stale. The local test injects a SQLite trigger failure after state updates and checks that the previous pointer and states remain unchanged. Recovery from machine, filesystem or hardware failure has not been established.

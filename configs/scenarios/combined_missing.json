@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "combined_missing",
+  "seed": 201,
+  "train_size": 6000,
+  "validation_size": 2000,
+  "evaluation_size": 400,
+  "onset": 200,
+  "duration": 100,
+  "monitoring_every": 50,
+  "window_count": 200,
+  "window_hours": 3,
+  "pattern": "gradual",
+  "mechanism": "combined",
+  "delay_mode": "exponential",
+  "label_delay_hours": 3.0,
+  "missing_fraction": 0.25
+}

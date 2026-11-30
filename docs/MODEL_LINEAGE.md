@@ -1,0 +1,3 @@
+# Lineage
+
+The immutable parent field identifies an already registered version. A parent foreign key and immutable records prevent missing parents and cycles in normal API registration. Candidate metadata preserves the adaptation strategy and can reference an experience. The Phase 5 importer accepts a completed persisted candidate and binds its validation to the candidate ID; the caller explicitly supplies a parent when known. Threshold changes, retraining, recalibration and historical reuse are distinguished by strategy metadata; artifact sharing is permitted without copying. A parent supplied by the caller is an assertion, not independently authenticated lineage.

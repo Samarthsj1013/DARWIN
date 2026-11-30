@@ -1,0 +1,3 @@
+# Drift evidence explanations
+
+The structured evidence adapter retains allowlisted detector, signal, category, state, effect, p-values, window counts, maturity and diagnosis fields when supplied. The synthetic study separately computes reference and current amount means and their observed direction, and sets the explanation cutoff after the complete current window. It does not create statistical evidence or infer concept change from covariates. Phase 4.6 concept detection reliability remains failed. Raw detector output may omit effect thresholds or persistence; unavailable fields must not be invented. The Phase 8 scenario study is a bounded synthetic investigation, not a validated new detector.
